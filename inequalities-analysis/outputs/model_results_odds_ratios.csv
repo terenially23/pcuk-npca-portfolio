@@ -1,0 +1,45 @@
+outcome,term,OR,lo95,hi95
+Early-stage diagnosis (stage 1-2) (Deprivation),Intercept,0.9251492725568333,0.8973496393554483,0.953810130382643
+Early-stage diagnosis (stage 1-2) (Deprivation),dep_score[T.2],1.0390779545838753,1.0054756180944393,1.0738032591465592
+Early-stage diagnosis (stage 1-2) (Deprivation),dep_score[T.3],1.037761603019566,1.0055337464480927,1.0710223784193336
+Early-stage diagnosis (stage 1-2) (Deprivation),dep_score[T.4],1.0701185805935467,1.0374870094079207,1.1037764966185653
+Early-stage diagnosis (stage 1-2) (Deprivation),dep_score[T.5],1.1561373087293474,1.1210441728760845,1.1923289991389896
+Early-stage diagnosis (stage 1-2) (Deprivation),t,1.00274124771657,1.0024251920928378,1.0030574029897903
+Early-stage diagnosis (stage 1-2) (Ethnicity),Intercept,0.9574692338610452,0.9368936521919655,0.9784966859852512
+Early-stage diagnosis (stage 1-2) (Ethnicity),"C(group, Treatment(reference='White'))[T.Asian]",1.243004357501542,1.1667972637036161,1.32418876940415
+Early-stage diagnosis (stage 1-2) (Ethnicity),"C(group, Treatment(reference='White'))[T.Black]",1.8301233688786192,1.7428260621719507,1.9217933550646964
+Early-stage diagnosis (stage 1-2) (Ethnicity),"C(group, Treatment(reference='White'))[T.Mixed and Other]",1.4997229218583985,1.4062293658475842,1.5994324233101467
+Early-stage diagnosis (stage 1-2) (Ethnicity),t,1.002424887176794,1.0020803052469853,1.0027695875968134
+Radical treatment: resection (Deprivation),Intercept,0.17622958658003227,0.16970187207203682,0.18300839470401212
+Radical treatment: resection (Deprivation),dep_score[T.2],1.1566159060822307,1.1094265401438537,1.2058124677898536
+Radical treatment: resection (Deprivation),dep_score[T.3],1.1887138943714362,1.1422077347820103,1.2371135999542007
+Radical treatment: resection (Deprivation),dep_score[T.4],1.2271363053288966,1.180113025828978,1.2760332941825225
+Radical treatment: resection (Deprivation),dep_score[T.5],1.2911592433815295,1.2422864137309484,1.3419547805910554
+Radical treatment: resection (Deprivation),t,0.9983497574891533,0.997963424005973,0.9987362405304804
+Radical treatment: resection (Ethnicity),Intercept,0.20257562396425116,0.1974439728594659,0.2078406488189659
+Radical treatment: resection (Ethnicity),"C(group, Treatment(reference='White'))[T.Asian]",1.176115748150033,1.0893349989654542,1.2698097962152952
+Radical treatment: resection (Ethnicity),"C(group, Treatment(reference='White'))[T.Black]",1.6014682880977742,1.5194700201678306,1.6878915962419156
+Radical treatment: resection (Ethnicity),"C(group, Treatment(reference='White'))[T.Mixed and Other]",1.7372921688170073,1.620971656626008,1.861959811262301
+Radical treatment: resection (Ethnicity),t,0.9981407233123988,0.9977054647438525,0.998576171766666
+Radiotherapy (Deprivation),Intercept,0.49604888064923786,0.47606181874465986,0.5168750828247808
+Radiotherapy (Deprivation),dep_score[T.2],0.9969333869747713,0.9526267820082791,1.043300689037684
+Radiotherapy (Deprivation),dep_score[T.3],1.0270684058449884,0.9833541535787289,1.0727259415602919
+Radiotherapy (Deprivation),dep_score[T.4],1.0242772495117711,0.9814784566321649,1.0689423458844125
+Radiotherapy (Deprivation),dep_score[T.5],1.0088057126304384,0.9669328625463607,1.0524918587995682
+Radiotherapy (Deprivation),t,0.998917897728151,0.998471703279887,0.9993642915706341
+Radiotherapy (Ethnicity),Intercept,0.5155920214176472,0.500885009485228,0.5307308614061758
+Radiotherapy (Ethnicity),"C(group, Treatment(reference='White'))[T.Asian]",0.8848706636814709,0.808010476035833,0.969042004610548
+Radiotherapy (Ethnicity),"C(group, Treatment(reference='White'))[T.Black]",0.6861644717175501,0.6387500036208773,0.7370985198880334
+Radiotherapy (Ethnicity),"C(group, Treatment(reference='White'))[T.Mixed and Other]",0.6960533464405178,0.6319159265709947,0.7667005066956668
+Radiotherapy (Ethnicity),t,0.9991048567473898,0.9986066547096762,0.999603307336692
+Systemic anti-cancer therapy (Deprivation),Intercept,0.10705229398997018,0.10069595839057893,0.11380986716530636
+Systemic anti-cancer therapy (Deprivation),dep_score[T.2],0.9939360465359447,0.9297154413047729,1.0625927253795648
+Systemic anti-cancer therapy (Deprivation),dep_score[T.3],0.9698049794010332,0.9094589804480029,1.0341551606953552
+Systemic anti-cancer therapy (Deprivation),dep_score[T.4],0.9671570208745208,0.9080485636105164,1.030113080414596
+Systemic anti-cancer therapy (Deprivation),dep_score[T.5],0.9403938181270423,0.883141155472885,1.0013580815379728
+Systemic anti-cancer therapy (Deprivation),t,1.0019353184024902,1.0012521446900258,1.0026189582575977
+Systemic anti-cancer therapy (Ethnicity),Intercept,0.10485139238384338,0.1004994906843379,0.10939174328118255
+Systemic anti-cancer therapy (Ethnicity),"C(group, Treatment(reference='White'))[T.Asian]",0.7853749150108489,0.6828623150089282,0.903276903075598
+Systemic anti-cancer therapy (Ethnicity),"C(group, Treatment(reference='White'))[T.Black]",0.8057278893799085,0.7268935929335716,0.8931120566142204
+Systemic anti-cancer therapy (Ethnicity),"C(group, Treatment(reference='White'))[T.Mixed and Other]",0.8644854040845023,0.7549773758068078,0.989877362982572
+Systemic anti-cancer therapy (Ethnicity),t,1.0020443027130752,1.001311069412689,1.0027780729405855
