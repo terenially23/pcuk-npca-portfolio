@@ -1,6 +1,10 @@
 # Prostate Cancer Inequalities & Audit Analytics
 
-<!-- Live demo badge: added once the dashboard is deployed to Streamlit Community Cloud, see Future work. -->
+<p align="center">
+  <a href="https://prostate-cancer-inequalities-analytics-tlly23.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Open%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+  </a>
+</p>
 
 A public-data health analytics project in two parts: a regression analysis of
 deprivation and ethnicity gradients in prostate cancer care in England, and an
@@ -99,8 +103,9 @@ the model.
   Re-implementing `dashboard/app.py` in Shiny is the natural next step, both to compare
   the two ecosystems directly and to match the tooling this kind of NHS audit work
   typically uses.
-- Deploy the Streamlit dashboard to Streamlit Community Cloud for a live, clickable
-  demo link (badge to follow once deployed).
+- ~~Deploy the Streamlit dashboard to Streamlit Community Cloud for a live, clickable
+  demo link (badge to follow once deployed).~~
+  **✅ Done (19/07/2026)** — [live demo](https://prostate-cancer-inequalities-analytics-tlly23.streamlit.app/)
 - Fit a proper multilevel/multivariable model once patient-level linked data (age,
   comorbidity, stage, deprivation, ethnicity, trust — all on the same patient) is
   available, resolving the age-confounding limitation flagged in
