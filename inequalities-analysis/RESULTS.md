@@ -38,9 +38,9 @@ age at diagnosis is strongly associated with both earlier stage and a preference
 radical local treatment over radiotherapy/systemic therapy. **This dataset only
 exposes marginal breakdowns — deprivation, ethnicity, and age are not cross-tabulated
 in the public dashboard, so age-structure confounding cannot be adjusted for here.**
-That is precisely the methodological problem the job description's first research
-question names directly ("how can we best capture ethnicity, deprivation and regional
-characteristics in the available linked data?") — with patient-level linked data
+That's a genuine, well-known methodological problem in this kind of analysis: how do you
+best capture ethnicity, deprivation, and regional characteristics when the available
+data only exposes marginals? With patient-level linked data
 (as NPCA holds internally), the fix is straightforward: include age (and ideally
 comorbidity, PSA at diagnosis, and stage) as covariates in a multilevel model with
 patients nested in diagnosing trust, rather than comparing unadjusted marginals.
