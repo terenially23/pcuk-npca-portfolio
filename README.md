@@ -8,9 +8,9 @@
 
 A public-data health analytics project in two parts: a regression analysis of
 deprivation and ethnicity gradients in prostate cancer care in England, and an
-audit-style dashboard that surfaces risk-adjusted variation between hospital
-providers. Built entirely on public NHS data — no linked patient-level data was
-accessed.
+audit-style dashboard — built twice, once in Python/Streamlit and once in
+R/Shiny — that surfaces risk-adjusted variation between hospital providers.
+Built entirely on public NHS data — no linked patient-level data was accessed.
 
 ## The problem
 
@@ -75,6 +75,10 @@ the stable URLs above and re-applies the prostate filter.
 
 ## Quick start
 
+The regression analysis and both dashboards are independent — pick whichever
+stack you want to try. Python (`dashboard/`) and R (`dashboard-r-shiny/`) read
+the same public data and produce the same two views.
+
 ```bash
 pip install -r requirements.txt
 
@@ -83,9 +87,15 @@ cd inequalities-analysis
 python 01_load_data.py
 python 02_analysis.py     # writes outputs/*.png and model_results_odds_ratios.csv
 
-# Run the dashboard
+# Run the dashboard (Python / Streamlit)
 cd ../dashboard
 streamlit run app.py
+```
+
+```r
+# Run the dashboard (R / Shiny) — from dashboard-r-shiny/
+install.packages(c("shiny", "plotly", "DT", "dplyr", "openxlsx"))
+shiny::runApp(".")
 ```
 
 ## Honest limitations
