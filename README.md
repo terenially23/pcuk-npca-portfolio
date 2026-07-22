@@ -31,7 +31,8 @@ performance data.
 | Folder | What it does |
 |---|---|
 | [`inequalities-analysis/`](inequalities-analysis/) | Quasi-binomial regression of deprivation and ethnicity gradients in stage-at-diagnosis and treatment access, with a candid discussion of a real confounding trap in the ethnicity result |
-| [`dashboard/`](dashboard/) | Streamlit app: (1) the same inequality trends, interactive; (2) risk-adjusted funnel plots of published provider-level performance indicators, flagging statistical outliers for quality improvement |
+| [`dashboard/`](dashboard/) | Streamlit app (Python): (1) the same inequality trends, interactive; (2) risk-adjusted funnel plots of published provider-level performance indicators, flagging statistical outliers for quality improvement |
+| [`dashboard-r-shiny/`](dashboard-r-shiny/) | The same dashboard, re-implemented in R + Shiny — matching the framework NPCA's own real dashboard is built in |
 
 ## Key finding
 
@@ -97,15 +98,16 @@ the model.
 
 ## Future work
 
-- **Rebuild the dashboard in R + Shiny.** The real National Prostate Cancer Audit
+- ~~**Rebuild the dashboard in R + Shiny.** The real National Prostate Cancer Audit
   dashboard is built in Shiny — this project used Python/Streamlit only because R
-  wasn't set up on the machine it was built on under a two-day deadline.
-  Re-implementing `dashboard/app.py` in Shiny is the natural next step, both to compare
-  the two ecosystems directly and to match the tooling this kind of NHS audit work
-  typically uses.
+  wasn't set up on the machine it was built on under a two-day deadline.~~
+  **✅ Done (22/07/2026)** — [`dashboard-r-shiny/`](dashboard-r-shiny/), same two views,
+  re-implemented in R + Shiny + plotly.
 - ~~Deploy the Streamlit dashboard to Streamlit Community Cloud for a live, clickable
   demo link (badge to follow once deployed).~~
   **✅ Done (19/07/2026)** — [live demo](https://prostate-cancer-inequalities-analytics-tlly23.streamlit.app/)
+- Deploy `dashboard-r-shiny/` to shinyapps.io for a live R demo link, mirroring the
+  Streamlit deployment above.
 - Fit a proper multilevel/multivariable model once patient-level linked data (age,
   comorbidity, stage, deprivation, ethnicity, trust — all on the same patient) is
   available, resolving the age-confounding limitation flagged in
